@@ -5,12 +5,12 @@
 <h1 align="center">练记 · LianJi</h1>
 
 <p align="center">
-  <strong>组间记下重量和次数，下次训练直接对照。</strong><br>
+  <strong>记下每组重量、次数和耐力训练时长，随时回顾上一次训练。</strong><br>
   Android 8.0 及以上 · 离线使用 · 无需账号
 </p>
 
 <p align="center">
-  <a href="https://github.com/Jiangshr-mjl/LianJi/releases/download/v1.2.0/LianJi-v1.2.0.apk"><strong>下载 Android 安装包 · v1.2.0</strong></a>
+  <a href="https://github.com/Jiangshr-mjl/LianJi/releases/download/v1.3.1/LianJi-v1.3.1.apk"><strong>下载 Android 安装包 · v1.3.1</strong></a>
   &nbsp; · &nbsp; <a href="https://github.com/Jiangshr-mjl/LianJi/releases">所有版本</a>
   &nbsp; · &nbsp; <a href="#english">English</a>
 </p>
@@ -32,25 +32,32 @@
 
 </details>
 
-## 第一次训练
+## 记录训练
 
-1. **新建动作。** 在「今日训练」点「新建训练动作」，输入名称，按需选择锻炼部位和器械。
-2. **记下第一组。** 填写公斤数和次数，点「保存这一组」就会自动打卡。自重动作可以填 0 kg。
-3. **继续下一组。** 点「添加一组」沿用上一组数据，只需调整重量或次数。下次练同一个动作时，还可以对照或复制上次的记录。
+在「今日训练」点「新建训练动作」。已有动作时，点「添加训练动作」→「新建动作」。输入名称，选择训练类型，部位和器械可按需填写。
+
+| 训练类型 | 需要记录 | 示例 |
+| --- | --- | --- |
+| 阻力训练 | 每组重量和次数，自重可填 0 kg | 卧推 42.5 kg × 10 次 |
+| 耐力训练 | 时长必填，强度和速度均可留空 | 平板支撑 45 秒，或跑步 30 分钟、强度中等、速度 8.5 km/h |
+
+保存后会自动打卡。点「添加一组」可沿用上组的重量和次数，点「添加记录」可继续记录下一段耐力训练。下次练同一动作时，可以对照或复制上次的记录。
+
+旧动作保留为阻力训练。没有记录的动作可编辑类型，已有记录的动作如需换一种记录方式，请另建一个不同名称的动作。
 
 ## 回顾训练
 
-**这个月练了几天？** 打开「训练日历」，有圆点的日期代表已打卡。点选日期可查看当天每组的重量和次数，也能补记训练或单独补签。
+**这个月练了几天？** 打开「训练日历」，有圆点的日期代表已打卡。点选日期可查看当天的组次和耐力训练明细，也能补记训练或单独补签。
 
-**上次卧推用了多重？** 在「动作汇总」搜索卧推，或按部位、器械查找。列表显示最近一次训练日的最重组。点开动作可以查看全部历史。
+**上次卧推用了多重？** 在「动作汇总」搜索卧推，或按部位、器械查找。阻力训练显示最近一次训练日的最重组，耐力训练显示最近一次训练日的累计时长。点开动作可以查看全部历史。
 
 <details>
 <summary>修改、归档和删除记录</summary>
 
 | 想做什么 | 在哪里操作 |
 | --- | --- |
-| 修改或删除一组 | 点已保存的组次行，修改后保存或选择「删除这一组」。 |
-| 只删当天某个动作的全部组 | 点动作右上角的垃圾桶。其他日期的记录和手动打卡都会保留。 |
+| 修改或删除一条记录 | 点已保存的记录，修改后保存或选择删除。 |
+| 只删当天某个动作的全部记录 | 点动作右上角的垃圾桶。其他日期的记录和手动打卡都会保留。 |
 | 隐藏动作并保留历史 | 在动作详情页选「归档动作」。可从「动作汇总」右上角的更多菜单进入「已归档动作」恢复。 |
 | 永久删除动作 | 在动作详情页选「删除动作」。确认后会一并删除该动作所有日期的训练记录。 |
 | 删除分类 | 进入「动作汇总」→ 更多菜单 →「管理分类」，点部位或器械，再点「删除分类」。关联动作移至「未分类」，记录保留。 |
@@ -61,29 +68,38 @@
 
 ## 安装与更新
 
-用安卓手机[下载 LianJi-v1.2.0.apk](https://github.com/Jiangshr-mjl/LianJi/releases/download/v1.2.0/LianJi-v1.2.0.apk)，打开文件并按系统提示安装。也可以在[最新发布页](https://github.com/Jiangshr-mjl/LianJi/releases/latest)的 **Assets** 中选择 `.apk` 文件。GitHub 自动生成的压缩包无法安装。
+用安卓手机[下载 LianJi-v1.3.1.apk](https://github.com/Jiangshr-mjl/LianJi/releases/download/v1.3.1/LianJi-v1.3.1.apk)，打开文件并按系统提示安装。也可以在[最新发布页](https://github.com/Jiangshr-mjl/LianJi/releases/latest)的 **Assets** 中选择 `.apk` 文件。GitHub 自动生成的压缩包无法安装。
 
 首次启动默认使用简体中文和深色模式。点「今日训练」右上角的齿轮可切换语言和外观，自定义动作名和分类名会保留原文。
 
-> **升级时请直接安装新版，保留原应用。** 训练记录只保存在手机上，当前版本没有云同步、导出或恢复功能。卸载应用、清除数据或丢失手机会导致记录丢失。
+> **升级时请直接安装新版，保留原应用。** 训练记录只保存在手机上，没有云同步。卸载或清除数据前，请先导出备份。
+
+## 本地备份与恢复
+
+1. 在「今日训练」右上角打开设置，点「导出备份」，将 JSON 文件保存到「下载」或「文档」文件夹。
+2. 换机时，把备份文件复制到新手机。在新手机的练记设置中点「导入恢复」，选择这份文件。
+3. 核对备份时间、动作数、阻力组数、耐力记录数和手动打卡天数，再点「替换并恢复」。
+
+**恢复会替换本机全部训练数据，不会合并。** 如需保留现有记录，请先另存一份备份。备份是明文文件，请妥善保管。
 
 <details>
 <summary>核对安装包的 SHA-256</summary>
 
-`LianJi-v1.2.0.apk`
+`LianJi-v1.3.1.apk`
 
 ```text
-d613b53912ed7cfb856bb7db3e56bac1ceb574c50cb3378ae587f492982e109e
+5806715d97f316d040d6e3628a00a2ff7983e2b9b44f05ace1c1a57e10e1eb77
 ```
 
 </details>
 
 ## English
 
-LianJi is an offline workout log for Android 8.0 and later. [Download the APK](https://github.com/Jiangshr-mjl/LianJi/releases/download/v1.2.0/LianJi-v1.2.0.apk), then open **今日训练 → ⚙ → English → Done**. No account is required.
+LianJi is an offline workout log for Android 8.0 and later. [Download the APK](https://github.com/Jiangshr-mjl/LianJi/releases/download/v1.3.1/LianJi-v1.3.1.apk), then open **今日训练 → ⚙ → English → Done**. No account is required.
 
-- **Today** — Create an exercise and log the weight in kilograms and the number of reps. Save your first set to check in.
-- **Calendar** — Review workouts by date or add sets you missed.
-- **Exercises** — Check the heaviest sets from your last workout for each exercise. Archive an exercise to hide it and keep its history.
+- **Today** — Choose Resistance for weight and reps or Endurance for duration. For a plank, enter just the seconds. Intensity and speed (km/h) are optional. Saving an entry checks you in.
+- **Calendar** — Review workouts by date or add entries you missed.
+- **Exercises** — Review the heaviest sets or total endurance time from your latest workout for each exercise. Archive an exercise to hide it and keep its history.
+- **Backups** — Open Today → Settings → Export backup. Save the JSON file and keep it private. On a new phone, choose Restore from file. Restoring replaces all local training data, so export a copy first if needed.
 
 Install updates over the existing app. Your records stay on this device. Uninstalling or clearing app data erases them.
